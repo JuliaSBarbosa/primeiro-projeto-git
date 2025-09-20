@@ -3,4 +3,4 @@
 
 - **Faculdade** 🎒: Fatec Ogari de Castro Pacheco (Itapira)
 - **Curso** 📚: Desenvolvimento de Software Multiplataforma
-- **Aluno** 👩🏽‍🎓: Julia Barbosa
+- **Aluna** 👩🏽‍🎓: Julia Barbosa
